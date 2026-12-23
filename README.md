@@ -1,2 +1,2 @@
 # santa-2026
-Santa 2026 – Reproduction of the 123,885 LB solution
+Santa 2026 – Exploratory Data Analysis and Puzzle Statistics
